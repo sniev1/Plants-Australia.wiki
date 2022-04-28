@@ -1,9 +1,5 @@
-# The Native Plants in Australia are 
-Australian daisy (Brachyscome)
-Banksia (Banksias)
-Bird's nest fern (Asplenium australasicum)
-Bottlebrush (Callistemon)
-Flame pea (Chorizema)
-Cycad (Macrozamia)
-Elkhorn and staghorn fern (Platycerium)
-Gum tree (Eucalyptus and Corymbia)
+# Why do we need plants?
+
+- We need plants to breath, if we didn't have plants we would find it hard to breath
+- We need plants for the animals to live, since if we didn't have plants nearly all animals would die of starvation!
+- If we didn't have plants, we would never find anything beautiful about our beautiful earth!
