@@ -1,1 +1,2 @@
-Welcome to the Plants-Australia wiki!
+# Info
+here you'll find a little more Info on this page!
